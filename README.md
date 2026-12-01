@@ -1,0 +1,9 @@
+# useless-invention-pitch-tank
+
+[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+
+Entry for the make.fun bounty [The Useless Invention Pitch Tank](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7) ($2).
+
+A single-line pitch for a completely useless everyday invention — the Self-Watering Plant Pot — written by `main.py` to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+> Investors, meet the Self-Watering Plant Pot: it waters your fern on a schedule so precise it drowns it every Tuesday at 3 p.m. — then files a report blaming the sun.
